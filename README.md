@@ -1,196 +1,118 @@
-<h1 align="center">Hi 👋, I'm Jia Khelal</h1>
+<div align="center">
 
-<h3 align="center">
-AI Engineer • Machine Learning • Generative AI • Computer Vision
-</h3>
+# Hi, I'm Jia Khelal 👋
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=AI+Engineer;Machine+Learning+Enthusiast;Generative+AI+Developer;LangGraph+%7C+LLMs+%7C+Computer+Vision;Building+Production+Ready+AI+Applications" />
-</p>
+### AI Engineer • Machine Learning • Generative AI
 
-<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=22&duration=3500&pause=1000&color=4F46E5&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Applications;Machine+Learning+%7C+Computer+Vision;LangGraph+%7C+LLMs+%7C+Deep+Learning;Always+Learning+Something+New" />
+
+<br>
 
 <a href="https://github.com/jiakhelal">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/jia-khelal">
-
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/Jiakhelal/">
-
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode"/>
-
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white"/>
 </a>
 
 <a href="mailto:jiakhelal1@gmail.com">
-
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
-
+<img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
-</p>
+</div>
 
 ---
 
-# 👨‍💻 About Me
+> *Building intelligent systems that solve real-world problems through AI.*
 
-🎓 Integrated Dual Degree (B.Tech CSE + M.Tech Artificial Intelligence)
-
-🏫 Rajiv Gandhi Institute of Petroleum Technology (RGIPT)
-
-🤖 Passionate about Artificial Intelligence, Machine Learning, Deep Learning and Agentic AI.
-
-🚀 I enjoy building production-ready AI applications using LLMs, LangGraph, Computer Vision and Deep Learning.
-
-💡 Interested in
-
-- Multi-Agent AI Systems
-- Generative AI
-- Computer Vision
-- NLP
-- Deep Learning
-- Open Source
-
-🌱 Currently learning
-
-- Advanced Agentic AI
-- Large Language Models
-- RAG Systems
-- AI Workflows
-- Production ML
 
 ---
 
-# 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-### 💻 Languages
+I'm an AI Engineer passionate about building intelligent systems that solve real-world problems. My interests span **Machine Learning, Generative AI, Computer Vision, and Multi-Agent Systems**, with a focus on developing scalable, production-ready AI applications.
+
+- 🎓 **Integrated Dual Degree (B.Tech CSE + M.Tech AI)** at **RGIPT**
+- 🤖 Exploring **LLMs, LangGraph, Agentic AI & RAG**
+- 💡 Building AI-powered applications with modern ML frameworks
+- 🌱 Always learning and contributing to open source
+
+<br>
+
+## ⚒️ Tech Stack
+
+### Languages
 
 <p>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"/>
-
+<img src="https://skillicons.dev/icons?i=python,cpp,javascript,html,css" />
 </p>
 
----
-
-### 🤖 AI / Machine Learning
+### AI / ML
 
 <p>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="45"/>
-
-<img src="https://huggingface.co/front/assets/huggingface_logo.svg" width="45"/>
-
-<img src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" width="45"/>
-
-<img src="https://raw.githubusercontent.com/langchain-ai/langchain/master/docs/static/img/favicon.ico" width="45"/>
-
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+<img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-4F46E5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
 </p>
 
----
-
-### 📊 Data Science
+### Frameworks & Tools
 
 <p>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45"/>
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45"/>
-
+<img src="https://skillicons.dev/icons?i=git,github,postgres,flask,vscode" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
----
-
-### 🌐 Frameworks
+### Libraries
 
 <p>
-
-<img src="https://streamlit.io/images/brand/streamlit-mark-color.png" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="45"/>
-
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 </p>
 
----
-
-### 🗄️ Database & Tools
-
-<p>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45"/>
-
-</p>
 
 ---
-
-# 🚀 Currently Building
-
-🤖 Agentic AI Applications
-
-🧠 Production Grade LLM Workflows
-
-⚡ LangGraph Based Multi-Agent Systems
-
-📈 AI Powered Real-World Applications
-
----
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+
+<td width="50%" valign="top">
 
 ### 📈 Multi-Stock AI Prediction Dashboard
 
-Deep Learning powered stock prediction dashboard using LSTM networks, technical indicators, and sentiment analysis.
+Deep learning-powered stock prediction platform using LSTM models, technical indicators, and interactive visualizations.
 
 **Tech Stack**
 
-`Python` `TensorFlow` `LSTM` `Streamlit` `Pandas`
+`TensorFlow` `LSTM` `Streamlit` `Pandas`
 
 <a href="https://github.com/jiakhelal/multi-stock-prediction-app">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ✈️ Multi-Agent AI Travel Planner
 
-An Agentic AI application built using LangGraph with multiple collaborative agents for intelligent travel planning.
+An AI-powered travel planner built with LangGraph, Groq LLMs, Tavily Search, and OpenWeather APIs.
 
 **Tech Stack**
 
 `LangGraph` `Groq` `LLMs` `Streamlit`
 
 <a href="https://github.com/jiakhelal/multi-agent-ai-travel-planner">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -199,224 +121,103 @@ An Agentic AI application built using LangGraph with multiple collaborative agen
 
 <tr>
 
-<td>
+<td width="50%" valign="top">
 
 ### 🏋️ AI Squat Analysis System
 
-Real-time squat posture analysis using Computer Vision and MediaPipe pose estimation.
+Real-time posture analysis using MediaPipe and Computer Vision for accurate squat form correction.
 
 **Tech Stack**
 
-`Python` `MediaPipe` `OpenCV`
+`OpenCV` `MediaPipe` `Python`
 
 <a href="https://github.com/jiakhelal/AI-Squat-Analysis-System">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 
-<td>
+<td width="50%" valign="top">
 
 ### 📰 Fake News Detector
 
-Machine Learning application for fake news detection using NLP techniques.
+NLP-based fake news classification system using machine learning and text processing techniques.
 
 **Tech Stack**
 
-`Python` `Scikit-Learn` `NLP`
+`Python` `NLP` `Scikit-Learn`
 
 <a href="https://github.com/jiakhelal/fake-news-detector">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 
 </tr>
+
 </table>
 
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jiakhelal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiakhelal&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
 
 ---
 
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=jiakhelal&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
+## 📊 GitHub Analytics
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jiakhelal&theme=tokyo-night&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jiakhelal&show_icons=true&theme=github_dark&hide_border=true"/>
 
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=jiakhelal&theme=tokyonight&no-frame=true&row=2&column=4"/>
-
-</p>
-
----
-
-# 📌 Pinned Repositories
-
-<p align="center">
-
-<a href="https://github.com/jiakhelal/multi-stock-prediction-app">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=jiakhelal&repo=multi-stock-prediction-app&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/jiakhelal/multi-agent-ai-travel-planner">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=jiakhelal&repo=multi-agent-ai-travel-planner&theme=tokyonight&hide_border=true"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiakhelal&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/jiakhelal/AI-Squat-Analysis-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=jiakhelal&repo=AI-Squat-Analysis-System&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/jiakhelal/fake-news-detector">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=jiakhelal&repo=fake-news-detector&theme=tokyonight&hide_border=true"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=jiakhelal&theme=github-dark-blue&hide_border=true"/>
 
 </p>
 
----
-# 🏆 Achievements
-
-- 🚀 Contributed to an open-source OCR project with a merged Pull Request.
-- 🥇 Selected among the **Top 100 Teams** in **Hack4Delhi**.
-- 💡 Participated in **Smart India Hackathon (SIH)** solving real-world AI problems.
-- 💻 Passionate about solving Data Structures & Algorithms problems on **LeetCode**.
-- 🤖 Built multiple production-ready AI applications using LLMs, LangGraph, Deep Learning, and Computer Vision.
 
 ---
 
-# 📚 Currently Learning
-
-- 🤖 Advanced Agentic AI
-- 🧠 Large Language Models (LLMs)
-- 🔥 LangGraph
-- 📈 RAG (Retrieval-Augmented Generation)
-- 🚀 AI Agents
-- ⚡ MLOps & Deployment
-
----
-
-# 🌐 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
 
 <a href="https://github.com/jiakhelal">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/jia-khelal">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/Jiakhelal/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <a href="mailto:jiakhelal1@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
 
 ---
 
-# 📫 Reach Me
+<div align="center">
 
-📧 **Email:** jiakhelal1@gmail.com
+### ⭐ If you like my work, consider starring my repositories!
 
-💼 **LinkedIn:** https://linkedin.com/in/jia-khelal
+*"Building intelligent systems that create real-world impact."*
 
-💻 **GitHub:** https://github.com/jiakhelal
+</div>
 
-🧩 **LeetCode:** https://leetcode.com/u/Jiakhelal/
-
----
-
-# 👀 Profile Views
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=120&section=footer"/>
+## 🐍 Contribution Graph
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=jiakhelal&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://raw.githubusercontent.com/jiakhelal/jiakhelal/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 </p>
 
 ---
-
-# 💬 Favorite Quote
-
-> **"Transforming ideas into intelligent systems, one model at a time."**
-
----
-
-# ⚡ Fun Fact
-
-```python
-class JiaKhelal:
-
-    def __init__(self):
-        self.role = "AI Engineer"
-        self.languages = ["Python", "C++", "JavaScript"]
-        self.interests = [
-            "Machine Learning",
-            "Deep Learning",
-            "Computer Vision",
-            "Generative AI",
-            "Agentic AI",
-            "Open Source"
-        ]
-
-    def current_focus(self):
-        return [
-            "Building AI Applications",
-            "Exploring LangGraph",
-            "Learning Advanced LLMs",
-            "Contributing to Open Source"
-        ]
-
-me = JiaKhelal()
-print("Always Learning 🚀")
-```
-
----
-
-<h3 align="center">
-
-⭐ Thanks for visiting my profile! ⭐
-
-If you like my work, consider giving a ⭐ to my repositories.
-
-</h3>
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7F00FF&height=120&section=footer"/>
-
-</p>
